@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerMate AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>💖 CareerMate AI 💖</h1>
+
+        <p class="subtitle">
+            Your AI Career Assistant
+        </p>
+
+        <!-- QUESTION -->
+
+        <div class="card">
+
+            <div class="card-header">
+                🎀 Your Question
+            </div>
+
+            <textarea
+                id="message"
+                placeholder="Ask anything about career, CV, or interview..."
+            ></textarea>
+
+            <div class="button-group">
+                <button onclick="sendMessage()">
+                    💌 Send
+                </button>
+
+                <button onclick="clearAll()" class="delete-btn">
+                    🗑 Clear
+                </button>
+            </div>
+
+        </div>
+
+        <!-- ANSWER -->
+
+        <div class="card">
+
+            <div class="card-header">
+                🤖 CareerMate AI Answer
+            </div>
+
+            <div id="answer-box">
+                <p class="placeholder">
+                    Your answer will appear here ✨
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            💗 by: azizaa 💗
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
